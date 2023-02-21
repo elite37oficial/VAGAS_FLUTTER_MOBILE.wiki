@@ -8,8 +8,8 @@
 ## Conteúdo:
 1. [Introdução](#-1.-Introdução)
 2. [Visão Geral](#Visão-Geral)
-3. [Regra de negócio](#3-regra-de-negócio)
-4. [Requisitos de Software](#4-requisitos-de-software)
+3. [Requisitos de Software](#3-requisitos-de-software)
+4. [Caso de uso](#4-caso-de-uso)
 
 ## 1. Introdução
 ### A comunidade elite37 se reunião visando aumentar os conhecimentos e a participação de projetos em equipe, o membros da comunidade desenvolveram de forma voluntaria o aplicativo Elite Vagas com o objetivos de trazer para toda a comunidade a disponibilidade de vagas Flutter com o objetivos de linkar candidatos e recrutadores.
@@ -28,13 +28,23 @@
 
 [⬆️Topo](#conteúdo)
 
-## 3. Regras de negócios
+## 3. Requisitos de Software
+
+### 3.2 Requisitos funcionais
+* Exibir lista de vagas
+* Filtrar vagas
+* Ver detalhes das vagas
+* Link com o recrutador (whatsapp, e-mail, link site externo)
+* Sempre que sair do app para um outro aplicativos exibir um alerta
+* Denunciar vagas
+
+### 3.3 Requisitos não funcionais
+* A Aplicação deve ser implementada em Flutter
+* Aplicação deve verificar a conexão da internet
+* Consumir os dados do back-end através de APIs
 
 [⬆️Topo](#conteúdo)
 
-## 4. Requisitos de Software
-
-### 3.2 Requisitos funcionais
-### 3.3 Requisitos não funcionais
+## 4. Caso de uso
 
 [⬆️Topo](#conteúdo)
