@@ -34,7 +34,7 @@
 * Exibir lista de vagas
 * Filtrar vagas
 * Ver detalhes das vagas
-* Link com o recrutador (whatsapp, e-mail, link site externo)
+* Link com o recrutador (WhatsApp, e-mail, link site externo)
 * Sempre que sair do app para um outro aplicativos exibir um alerta
 * Denunciar vagas
 
@@ -46,6 +46,6 @@
 [⬆️Topo](#conteúdo)
 
 ## 4. Protótipo
-[Figma](https://www.figma.com/file/yqhRyfO6cYTiEPUATo6QMm/App-Vagas---New-Design?node-id=0%3A1&t=WtknnYt0i0Hmudby-1)
+[Visualizar Protótipo no Figma.](https://www.figma.com/file/yqhRyfO6cYTiEPUATo6QMm/App-Vagas---New-Design?node-id=0%3A1&t=WtknnYt0i0Hmudby-1)
 
 [⬆️Topo](#conteúdo)
