@@ -1,13 +1,31 @@
-# Versão 
-## 1.0
-# Data da Versão
-## 20/02/2023
+## Versão: 1.0
+## Data da Versão: 20/02/2023
+
 | **Versão Do Documento** | **Autor(es)** | **Data** | **Ação** |
 |---|:--:|:--:|-:|
 | 1.0 | Valdir Giorgi |20/02/2023 | Criação inicial |
 
-# Conteúdo:
-## Introdução
-## Visão Geral
-## Requisitos de Software
+## Conteúdo:
+1. [Introdução](#-1.-Introdução)
+2. [Visão Geral](#Visão-Geral)
+3. [Requisitos de Software](3.-Requisitos-de-Software)
+
+## 1. Introdução
+### A comunidade elite37 se reunião visando aumentar os conhecimentos e a participação de projetos em equipe, o membros da comunidade desenvolveram de forma voluntaria o aplicativo Elite Vagas com o objetivos de trazer para toda a comunidade a disponibilidade de vagas Flutter com o objetivos de linkar candidatos e recrutadores.
+
+## 2. Visão-Geral
+### 2.1 Arquitetura do Software.
+* Client-server
+
+### 2.2 Premissas de Desenvolvimento
+* Ser criado em Flutter
+* Cobrir 90% de testes
+* Deve ser executado em Android e iOS
+* Logicas complexas deve ser executadas no Back-end
+
+### 3. Requisitos de Software
+
+
+
+
 
