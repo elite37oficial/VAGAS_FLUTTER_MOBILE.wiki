@@ -9,7 +9,7 @@
 1. [Introdução](#-1.-Introdução)
 2. [Visão Geral](#Visão-Geral)
 3. [Requisitos de Software](#3-requisitos-de-software)
-4. [Caso de uso](#4-caso-de-uso)
+4. [Protótipo](#4-Protótipo)
 
 ## 1. Introdução
 ### A comunidade elite37 se reunião visando aumentar os conhecimentos e a participação de projetos em equipe, o membros da comunidade desenvolveram de forma voluntaria o aplicativo Elite Vagas com o objetivos de trazer para toda a comunidade a disponibilidade de vagas Flutter com o objetivos de linkar candidatos e recrutadores.
@@ -45,6 +45,7 @@
 
 [⬆️Topo](#conteúdo)
 
-## 4. Caso de uso
+## 4. Protótipo
+[Figma](https://www.figma.com/file/yqhRyfO6cYTiEPUATo6QMm/App-Vagas---New-Design?node-id=0%3A1&t=WtknnYt0i0Hmudby-1)
 
 [⬆️Topo](#conteúdo)
